@@ -1,0 +1,1488 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+body{
+    color: #ffffff;
+}
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+}    
+ul{
+    list-style: none;
+
+}
+a{
+    text-decoration: none;
+    color: #ffffff;
+    border: none;
+    outline: none;
+    background-color: transparent;
+}
+hr{
+    border: 1px solid #71777D;
+}
+.btn{
+    padding: 12px 34px;
+    border-radius: 109px;
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+}
+.active{
+    border-bottom: 3px solid #095e40;
+    border-radius: 5px;
+    background-color: #0a8a7b;
+    font-weight: 600;
+}
+.header-bars{
+    display: none;
+    font-size: 24px;
+    cursor: pointer;
+
+}
+.header{
+    background-color: #0B9586;
+    padding-block: 16px;
+}
+.header-content{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo{
+    width: 157px;
+    height: 54px;
+
+}
+.logo img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    
+}
+.nav-links-list{
+    display: flex;
+    gap: 8px;
+    font-size: 18px;
+    font-weight: 400;
+}
+.nav-links-list li a{
+    padding: 8px 28px;
+    transition: .1s;
+}
+.nav-links-list li a:hover{
+    border-bottom: 3px solid #095e40;
+    border-radius: 5px;
+    background-color: #0a8a7b;
+}
+.header-call-us{
+    text-align: right;
+}
+.call-us-number{
+    font-size: 24px;
+    font-weight: 700;
+}
+.hero{
+    background: url(Images/solar-panels-meadow\ 1.png) no-repeat center;
+    background-size: 100% 100%;
+    height: calc(100vh - 86px); 
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.hero-content{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    width: 100%;
+    position: absolute;
+    left: 0;
+    top: 70px;
+    padding: 0 40px;
+}
+.hero-content-text{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    max-width: 730px;
+}
+.hero-content h1{
+    font-size: 48px;
+    font-weight: 700;
+}
+.hero-content p{
+    font-size: 24px;
+    font-weight: 400;
+}
+.btns{
+    display: flex;
+    gap: 24px;
+}
+.call-us-btn{
+    background-color: #0B9586;
+    transition: .1s;
+}
+.call-us-btn:hover{
+    background-color: #186f66;
+}
+.request-btn{
+    background-color: #FFBB1C;
+    transition: .1s;
+}
+.request-btn:hover{
+    background-color: #e0a313;
+}
+
+.about-content{
+    display: flex;
+    justify-content: space-between;
+    margin: 80px auto;
+    
+}
+.about-content-left{
+    color: #101828;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    max-width: 594px;
+}
+.about-title{
+    font-size: 42px;
+    font-weight: 600;
+}
+.about-content-text{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+.about-content-right {
+    position: relative;
+    right: 0;
+}
+.solar-panels{
+    width: 90px;
+    height: 90px;
+}
+.about-content-right-text{
+    padding: 24px 30px;
+    background-color: #FFBB1C;
+    color: #101828;
+    width: 266px;
+    height: 208px;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: 400;
+    position: absolute;
+    bottom: 20px;
+    left: -50px;
+}
+.about-feature span{
+    color: #84BD3A;
+    font-size: 20px;
+    font-weight: 700;
+}
+.about-feature p{
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 30px;
+    gap: 10px;
+}
+.about-feature{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.about-feature div{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.green{
+    background-image: url(Images/green.png);
+    height: 505px;
+    background-size: cover;
+}
+.green-content{
+    display: flex;
+    align-items: center;
+}
+.green-content-text{
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    max-width: 678px;
+    margin: 150px 0;
+}
+
+.green-title{
+    font-size: 42px;
+    font-weight: 600;
+}
+.green-text{
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 140%;
+    
+}
+.green-btn{
+    background-color: #FFBB1C;
+    max-width: 173px;
+    transition: .1s;
+}
+.green-btn:hover{
+    background-color: #e0a313;
+}
+.solar-kits{
+    margin: 80PX 0;
+}
+.solar-kits-content-text{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    max-width: 936px;
+    justify-content: center;
+    color: #101828;
+    margin: 0px auto;
+    margin-bottom: 40px;
+}
+.solar-kits-title{
+    font-size: 42px;
+    font-weight: 600;
+    text-align: center;
+}
+.solar-kits-text{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    letter-spacing: 0;
+    text-align: center;
+}
+.solar-kits-content-grid{
+    display: flex;
+    justify-content: space-between;
+}
+.grid-item{
+    width: 358.67px;
+    box-shadow: 0px 1px 2px 0px rgba(16, 24, 40, 0.1);
+    cursor: pointer;
+    transition: .3s;
+}
+.grid-item:hover{
+    transform: translateY(-10px);
+}
+.grid-item img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+}
+.grid-item-text{
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    color: #101828;
+}
+.grid-title{
+    font-size: 20px;
+    font-weight: 600;
+}
+.grid-link{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.grid-link a{
+    color: #3CAB90;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    letter-spacing: 0;
+}
+.repair{
+    background-image: url(Images/repair.png);
+    height: 505px;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.repair-content {
+    background-color: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(5px);
+    padding: 44px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    border-radius: 12px;
+    text-align: center  ;
+    max-width: 858px;
+}
+
+.repair-title{
+    font-size: 42px;
+    font-weight: 600;
+}
+.repair-text{
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 140%;
+    letter-spacing: 0;
+    text-align: center;
+}
+.energy{
+    padding: 80px 0;
+    background-color: rgba(255, 187, 28, 0.05);
+}
+.left-energy{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    color: #101828;
+    max-width: 370px;
+}
+.energy-logo{
+    padding: 28px;
+    background-color: #3CAB90;
+    width: 56px;
+    height: 56px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    outline: 10px solid #d8eee8;
+
+}
+.energy-logo img{
+    width: 28px;
+    height: 28px;
+    border-radius: 10px;
+}
+.energy-content{
+    display: flex;
+    gap: 32px;
+}
+.energy-content-text{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.energy-title{
+    font-size: 42px;
+    font-weight: 600;
+    line-height: 100%;
+    letter-spacing: -2%;
+}
+.energy-text{
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 28px;
+}
+
+.energy-image img{
+    width: 100%;
+    max-height: 106px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.energy-item{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    max-width: 358.67px;
+    padding: 24px;
+    border-radius: 12px;
+    border: 1px solid #3CAB90;
+    background-color:  rgba(60, 171, 144, 0.05);
+    
+}
+.energy-item h1{
+    font-size: 20px;
+    font-weight: 600;
+    color: #101828;
+}
+.energy-item p{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    letter-spacing: 0;
+    color: #475467;
+}
+.energy-grid{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px;
+}
+.this{
+    margin-top: 42px;
+}
+
+
+
+
+.value{
+    padding: 80px 0;
+}
+.value-image img{
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+
+}
+.value-image{
+    width: 100%;
+    height: 100%;
+}
+.value-content{
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+.value-content-grid{
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+}
+.value-content-text{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 28px;
+}
+.value-title{
+    font-size: 42px;
+    font-weight: 600;
+    line-height: 100%;
+    letter-spacing: -2%;
+    color: #101828;
+}
+.value-text{
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 28px;
+    letter-spacing: 0;
+    color: #475467;
+}
+
+.value-item {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    max-width: 358.67px;
+    padding: 24px;
+    border-radius: 12px;
+    border: 1px solid #3CAB90;
+    background-color: rgba(60, 171, 144, 0.15);
+}
+
+.value-item h1 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #101828;
+}
+
+.value-item p {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    color: #475467;
+}
+
+
+
+.comment{
+    padding: 80px 0;
+}
+.comment-content{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.left-comment{
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    max-width: 400px;
+    color: #1C1C1C;
+}
+.left-comment img{
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+}
+.left-comment h1{
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 64px;
+    letter-spacing: 0;
+
+}
+.left-comment p{
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 32px;
+}
+
+
+
+.right-comment{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+    gap: 87px;
+    background-color: #F5F5F5;
+    border-radius: 24px;
+}
+.header-comment{
+    display: flex;
+}
+.move-circle{
+    display: flex;
+    gap: 8px;
+}
+.move-circle span{
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+}
+.comment-span-active{
+    background-color: #6B6B6B;
+}
+.comment-span{
+    background-color: #D9D9D9;
+}
+.real-comment{
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 150%;
+    letter-spacing: 0;
+    color: #101828;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+.real-comment-title{
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 100%;
+    letter-spacing: 0;
+    color: #3CAB90;
+}
+.comment-writer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.comment-writer-left{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #1C1C1C;
+}
+.writer-name{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.current-name{
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 100%;
+    letter-spacing: 0;
+}
+.comment-writer-right{
+    display: flex;
+    gap: 16px;
+}
+.arrow img{
+    width: 48px;
+    height: 48px;
+    cursor: pointer;
+}
+
+
+footer{
+    padding: 80px 0;
+    background-color: #283646;
+}
+.footer-top{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.footer-logo img{
+    width: 180px;
+    height: 64px;
+    object-fit: cover;
+}
+.footer-left{
+    display: flex;
+    flex-direction: column;
+    gap: 38px;
+}
+.footer-nav ul{
+    display: flex;
+    gap: 24px;
+}
+.footer-nav ul a{
+    transition: .1s;
+}
+.footer-nav ul a:hover{
+    color: #3CAB90;
+}
+.footer-right{
+    align-self: flex-end;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    
+}
+.footer-right-title{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    letter-spacing: 0.3;
+    color: #ffffff;
+}
+.footer-right-input{
+    padding-left: 20px;
+    border-radius: 38px;
+    background-color: #FFFFFF17;
+    border: 1px solid #B3BDC7;
+}
+.subscribe-btn{
+    background-color: #FFBB1C;
+    transition: .1s;
+}
+.subscribe-btn:hover{
+    background-color: #e0a313;
+}
+.footer-input{
+    background-color: transparent;
+    border: none;
+    outline: none;
+    color: #ffffff;
+}
+.footer-content{
+    display: flex;
+    flex-direction: column;
+    gap: 54px;
+}
+.footer-bottom{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #92989F;
+}
+.footer-bottom-left ul{
+    display: flex;
+    gap: 24px;
+}
+.footer-bottom-left ul a{
+    color: #92989F;
+}
+.footer-bottom-left ul a:hover{
+    color: #ffffff;
+}
+
+@media (max-width: 1200px) {
+    .container{
+        max-width: 980px;
+    }
+    .about-content-left{
+        gap: 40px;
+        max-width: 450px;
+    }
+    .about-title{
+        font-size: 32px;
+    }
+    .about-text{
+        font-size: 14px;
+    }
+    .about-content-text{
+        gap: 12px;
+    }
+
+
+    .about-feature span{
+        font-size: 16px;
+    }
+    .about-feature p{
+        font-size: 18px;
+    }
+    .about-feature{
+        gap: 10px;
+    }
+    .about-content-right-text{
+        padding: 15px 14px;
+        width: 200px;
+        height: 160px;
+        display: flex;
+        justify-content: space-around;
+    }
+    .about-content-right-text svg{
+        width: 70px;
+        height: 70px;
+    }
+    .about-content-right-text p{
+        font-size: 15px;
+    }
+    .about-content-right img{
+        width: 360px;
+    }
+
+    .energy-item{
+        gap: 12px;
+        min-width: 300px;
+        
+    }
+    .energy-item h1{
+        font-size: 18px;
+    }
+    .energy-item p{
+        font-size: 14px;
+        line-height: 20px;
+    }
+    .energy-title{
+        font-size: 32px;
+    }
+    .energy-text{
+        font-size: 16px;
+    }
+    
+
+    .left-comment{
+        gap: 28px;
+        max-width: 400px;
+        min-width: 300px;
+    }
+    .left-comment img{
+        width: 50px;
+        height: 50px;
+    }
+    .left-comment h1{
+        font-size: 32px;
+        line-height: 40px;
+    
+    }
+    .left-comment p{
+        font-size: 16px;
+        max-width: 90%;
+    }
+
+    
+    .right-comment{
+        padding: 20px;
+        gap: 20px;
+    }
+    .header-comment{
+        gap: 10px;
+    }
+    .real-comment{
+        font-size: 22px;
+        gap: 28px;
+    }
+    .real-comment-title{
+        font-size: 14px;
+    }
+    .writer-name{
+        gap: 4px;
+    }
+    
+    .current-name{
+        font-size: 16px;
+        
+    }
+    .comment-writer-right{
+        gap: 10px;
+    }
+    .arrow img{
+        width: 40px;
+        height: 40px;
+    }
+}
+
+
+@media (max-width: 980px) {
+    .container{
+        max-width: 800px;
+    }
+
+
+
+    .logo{
+        width: 120px;
+        height: 40px;
+    }
+    .header-content{
+        padding: 0 20px;
+    }
+    .logo img{
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        
+    }
+    .nav-links-list{
+        font-size: 16px;
+        gap: 4px;
+    }
+    .nav-links-list li a{
+        padding: 8px 18px;
+    }
+    .call-us-number{
+        font-size: 20px;
+    }
+
+
+    .hero{
+        padding: 0 40px;
+    }
+    .hero-content{
+        top: 160px;
+    }
+    .hero-content-text{
+        gap: 16px;
+    }
+    .hero-content h1{
+        font-size: 32px;
+    }
+    .hero-content p{
+        font-size: 16px;
+    }
+    .btns{
+        gap: 12px;
+    }
+    .call-us-btn{
+        padding: 10px 20px;
+    }
+    .request-btn{
+        padding: 12px 24px;
+    }
+
+
+    .about-content{
+        padding: 0 40px;
+    }
+    .about-content-left{
+        gap: 40px;
+        max-width: 400px;
+    }
+    .about-title{
+        font-size: 28px;
+    }
+    .about-text{
+        font-size: 14px;
+    }
+    .about-content-text{
+        gap: 12px;
+    }
+
+
+    .about-feature span{
+        font-size: 14px;
+    }
+    .about-feature p{
+        font-size: 16px;
+    }
+    .about-feature{
+        gap: 8px;
+    }
+    .about-content-right-text{
+        padding: 10px 14px;
+        width: 180px;
+        height: 140px;
+        gap: 10px;
+    }
+    .about-content-right-text p{
+        font-size: 14px;
+    }
+    .about-content-right img{
+        width: 320px;
+    }
+
+    .green-content{
+        padding: 0 40px;
+    }
+    .green-title{
+        font-size: 32px;
+    }
+    .green-text{
+        font-size: 16px;
+    }
+
+    .solar-kits{
+        padding: 0 40px;
+    }
+    .solar-kits-content-grid{
+        gap: 12px;
+    }
+    .grid-item{
+        width: 250px;
+    }
+    .grid-title{
+        font-size: 18px;
+    }
+    .grid-text{
+        font-size: 14px;
+    }
+
+
+    .repair{
+        padding: 0 40px;
+    }
+    .repair-content{
+        max-width: 700px;
+    }
+    .repair-title{
+        font-size: 32px;
+    }
+    .repair-text{
+        font-size: 16px;
+    }
+
+    .energy-content{
+        flex-direction: column;
+    }
+
+    .left-energy{
+        width: 100%;
+        max-width: 100%;
+        align-items: center;
+        text-align: center;
+    }
+    .energy-grid{
+        place-items: center;
+        gap: 12px;
+        padding: 0 80px;
+    }
+    .energy-item{
+        gap: 12px;
+        max-width: 300px;
+        min-width: 10px;
+        
+    }
+
+    .value{
+        padding-left: 40px;
+        padding-right: 40px;
+    }
+    .value-item {
+        gap: 12px;
+        max-width: 250px;
+        padding: 12px;
+    }
+    
+    .value-item h1 {
+        font-size: 18px;
+    }
+    
+    .value-item p {
+        font-size: 14px;
+    }
+    .value-image{
+        width: 50px;
+        height: 50px;
+    }
+    .value-image img{
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .comment-content{
+        padding: 0 20px;
+    }
+    .left-comment{
+        gap: 28px;
+        max-width: 400px;
+        min-width: 300px;
+    }
+    .left-comment img{
+        width: 40px;
+        height: 40px;
+    }
+    .left-comment h1{
+        font-size: 28px;
+        line-height: 32px;
+    
+    }
+    .left-comment p{
+        font-size: 14px;
+    }
+
+
+    .right-comment{
+        padding: 20px;
+        gap: 10px;
+    }
+    .real-comment{
+        font-size: 20px;
+        gap: 20px;
+    }
+    .current-name{
+        font-size: 14px;
+        font-weight: 800;
+    }
+    .real-comment-title{
+        font-size: 12px;
+    }
+    .comment-writer-right{
+        gap: 10px;
+    }
+    .arrow img{
+        width: 30px;
+        height: 30px;
+    }
+
+    footer{
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .footer-logo img{
+        width: 145px;
+        height: 40px;
+    }
+    .footer-left{
+        gap: 20px;
+    }
+    .footer-nav ul{
+        gap: 18px;
+    }
+    .footer-right-title{
+        font-size: 14px;
+    }
+    .footer-input{
+        width: 135px;
+    }
+    .footer-content{
+        gap: 40px;
+    }
+    .footer-bottom-left ul{
+        gap: 16px;
+    }
+
+}
+@media (max-width: 768px) {
+    .container{
+        max-width: 660px;
+    }
+    .logo{
+        width: 100px;
+        height: 30px;
+        margin-right: 20px;
+    }
+    .header-content{
+        padding: 0 10px;
+    }
+
+    .call-us-number{
+        font-size: 18px;
+    }
+
+
+    .hero{
+        padding: 0 30px;
+        text-align: center;
+    }
+    .hero-content{
+        gap: 40px;
+    }
+    .hero-content h1{
+        font-size: 28px;
+    }
+    .hero-content p{
+        font-size: 14px;
+    }
+    .btns{
+        gap: 8px;
+    }
+    .call-us-btn{
+        padding: 8px 16px;
+        width: 100%;
+        font-size: 16px;
+    }
+    .request-btn{
+        padding: 15px 16px;
+        width: 100%;
+        font-size: 16px;
+    }
+
+
+    .about-content{
+        padding: 0 20px;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 40px;
+    }
+    .about-content-left{
+        gap: 40px;
+        width: 100%;
+        max-width: 500px;
+        align-items: center;
+    }
+
+
+    .about-feature span{
+        font-size: 12px;
+    }
+    .about-feature p{
+        font-size: 12px;
+        line-height: 140%;
+        letter-spacing: 0;
+        text-align: left;
+        
+    }
+    .about-feature{
+        gap: 8px;
+        width: 60%;
+        
+    }
+    .about-content-right-text{
+        padding: 10px 14px;
+        width: 180px;
+        height: 140px;
+        gap: 10px;
+        text-align: left;
+    }
+    .about-content-right-text p{
+        font-size: 14px;
+    }
+    .about-content-right img{
+        width: 320px;
+    }
+
+
+    .green-content{
+        text-align: center;
+    }
+    .green-btn{
+        max-width: 100%;
+        font-size: 16px;
+    }
+
+    .solar-kits-content-grid{
+        gap: 0px;
+    }
+    .grid-item{
+        width: 200px;
+    }
+    .grid-title{
+        font-size: 16px;
+    }
+    .grid-text{
+        font-size: 12px;
+    }
+    .grid-link a{
+        font-size: 12px;
+    }
+
+
+    .repair-content{
+        max-width: 500px;
+    }
+    .repair-title{
+        font-size: 28px;
+    }
+    .repair-text{
+        font-size: 14px;
+    }
+
+    .energy-grid{
+        gap: 14px;
+        padding: 0px;
+    }
+
+    .value{
+        padding: 0px;
+    }
+    .value-content-grid{
+        flex-direction: column;
+        align-items: center;
+    }
+    .value-item {
+        gap: 12px;
+        max-width: 350px;
+        align-items: center;
+        padding: 12px;
+    }
+    
+    .value-item h1 {
+        font-size: 18px;
+    }
+    
+    .value-item p {
+        font-size: 14px;
+    }
+    
+
+    .comment-content{
+        padding: 0 20px;
+        flex-direction: column;
+        align-items: center;
+    }
+    .left-comment{
+        gap: 28px;
+        max-width: 400px;
+        min-width: 300px;
+        align-items: center;
+        text-align: center;
+    }
+    .left-comment img{
+        width: 50px;
+        height: 50px;
+    }
+    
+
+
+    footer{
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .footer-logo img{
+        width: 120px;
+        height: 30px;
+    }
+    .footer-left{
+        gap: 20px;
+    }
+    .footer-nav ul{
+        gap: 12px;
+    }
+    .footer-nav ul li a{
+        font-size: 14px;
+    }
+    .footer-right-title{
+        font-size: 12px;
+    }
+    .footer-input{
+        width: 100px;
+    }
+    .subscribe-btn{
+        padding: 12px 16px;
+        font-size: 12px;
+    }
+    .footer-content{
+        gap: 30px;
+    }
+    .footer-bottom-left ul{
+        gap: 12px;
+    }
+    .footer-bottom-left ul li a{
+        font-size: 12px;
+    }
+    .footer-bottom-right{
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 660px) {
+    .container{
+        max-width: 500px;
+    }
+    
+    .logo{
+        width: 100px;
+    }
+    .nav-links-list{
+        display: none;
+    }
+    .header-bars{
+        display: block;
+    }
+    .header-call-us{
+        display: none;
+    }
+
+
+
+    .hero-content{
+        top: 50px;
+    }
+    .hero-content h1{
+        font-size: 24px;
+    }
+    .hero-content p{
+        font-size: 14px;
+        align-self: center;
+        max-width: 80%;
+        line-height: 140%;
+    }
+    .btns{
+        flex-direction: column;
+    }
+    .call-us-btn{
+        padding: 15px 16px;
+        font-size: 16px;
+    }
+    .request-btn{
+        font-size: 16px;
+    }
+
+
+    
+    .solar-kits-content-grid{
+        gap: 20px;
+        flex-direction: column;
+        align-items: center;
+    }
+    .grid-item{
+        width: 300px;
+    }
+
+    .repair-content{
+        padding: 30px;
+        max-width: 400px;
+    }
+    .repair-title{
+        font-size: 24px;
+    }
+    .repair-text{
+        font-size: 12px;
+    }
+
+
+    .energy-grid{
+        grid-template-columns: 1fr;
+    }
+
+    .value-title{
+        font-size: 28px;
+    }
+
+    .real-comment-text{
+        font-size: 17px;
+    }
+
+    .current-name{
+        font-size: 14px;
+        font-weight: 700;
+    }
+    .left-comment img{
+        width: 40px;
+        height: 40px;
+    }
+    .writer-img img{
+        width: 50px;
+        height: 50px;
+    }
+    
+
+
+    footer{
+        padding: 50px 20px;
+        padding-bottom: 0;
+    }
+
+    .footer-top{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .footer-logo img{
+        width: 150px;
+        height: 50px;
+    }
+    .footer-left{
+        gap: 30px;
+        align-items: center;
+    }
+    .footer-nav ul{
+        gap: 12px;
+        flex-direction: column;
+        align-items: center;
+    }
+    .footer-nav ul li a{
+        font-size: 16px;
+        font-weight: 500;
+    }
+    .footer-right{
+        align-self: center;
+        text-align: center;
+        width: 100%;
+    }
+    .footer-right-title{
+        font-size: 18px;
+        font-weight: 400;
+    }
+    .footer-right-input{
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .footer-input{
+        width: 100%;
+    }
+    .subscribe-btn{
+        padding: 15px 32px;
+    }
+    .footer-content{
+        gap: 50px;
+    }
+    .footer-bottom{
+        flex-direction: column;
+        gap: 40px;
+    }
+    .footer-bottom-left ul{
+        gap: 12px;
+    }
+    .footer-bottom-left ul li a{
+        font-size: 12px;
+    }
+    .footer-bottom-right{
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .about-content-right-text{
+        padding: 10px 14px;
+        width: 150px;
+        height: 120px;
+        gap: 5px;
+        text-align: left;
+    }
+    .about-content-right-text p{
+        font-size: 12px;
+    }
+    .about-content-right-text svg{
+        width: 50px;
+        height: 50px;
+    }
+    .about-content-right img{
+        width: 280px;
+    }
+    .hero-content h1{
+        font-size: 20px;
+    }
+    .hero-content p{
+        font-size: 12px;
+        align-self: center;
+        max-width: 80%;
+        line-height: 140%;
+    }
+    .hero{
+        background: url(Images/solar-panels-meadow\ 1.png);
+        background-size: cover;
+        height: 400px;
+        display: flex;
+        align-items: center;
+        position: relative;
+    }
+}
